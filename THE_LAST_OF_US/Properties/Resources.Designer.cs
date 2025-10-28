@@ -93,6 +93,16 @@ namespace THE_LAST_OF_US.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _927_2560x1440_desktop_hd_the_last_of_us_game_background_image__1_ {
+            get {
+                object obj = ResourceManager.GetObject("927-2560x1440-desktop-hd-the-last-of-us-game-background-image (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Panfleto_Minimalista_Moderno_Cuide_da_Natureza_Verde_Cinza {
             get {
                 object obj = ResourceManager.GetObject("Panfleto Minimalista Moderno Cuide da Natureza Verde Cinza", resourceCulture);
@@ -136,6 +146,16 @@ namespace THE_LAST_OF_US.Properties {
         internal static System.Drawing.Bitmap supernatural {
             get {
                 object obj = ResourceManager.GetObject("supernatural", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap supernatural1 {
+            get {
+                object obj = ResourceManager.GetObject("supernatural1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

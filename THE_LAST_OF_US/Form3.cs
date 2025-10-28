@@ -42,5 +42,10 @@ namespace THE_LAST_OF_US
 
             this.Hide();
         }
+
+        private void Form3_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
