@@ -153,6 +153,26 @@ namespace THE_LAST_OF_US.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap supernatural__1_ {
+            get {
+                object obj = ResourceManager.GetObject("supernatural (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap supernatural__2_ {
+            get {
+                object obj = ResourceManager.GetObject("supernatural (2)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap supernatural1 {
             get {
                 object obj = ResourceManager.GetObject("supernatural1", resourceCulture);

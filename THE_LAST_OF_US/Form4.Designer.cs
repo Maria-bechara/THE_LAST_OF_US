@@ -45,6 +45,7 @@
             this.BtnEditar = new System.Windows.Forms.Button();
             this.BtnNovo = new System.Windows.Forms.Button();
             this.dvgDados = new System.Windows.Forms.DataGridView();
+            this.button1 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dvgDados)).BeginInit();
             this.SuspendLayout();
             // 
@@ -112,7 +113,7 @@
             this.label6.BackColor = System.Drawing.Color.Black;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.ForeColor = System.Drawing.Color.White;
-            this.label6.Location = new System.Drawing.Point(124, 323);
+            this.label6.Location = new System.Drawing.Point(120, 323);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(97, 33);
             this.label6.TabIndex = 5;
@@ -121,7 +122,7 @@
             // txtID
             // 
             this.txtID.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtID.Location = new System.Drawing.Point(242, 108);
+            this.txtID.Location = new System.Drawing.Point(242, 119);
             this.txtID.Multiline = true;
             this.txtID.Name = "txtID";
             this.txtID.Size = new System.Drawing.Size(157, 32);
@@ -155,7 +156,7 @@
             "Vivo",
             "Morto",
             "Infectado"});
-            this.combStatus.Location = new System.Drawing.Point(242, 284);
+            this.combStatus.Location = new System.Drawing.Point(242, 280);
             this.combStatus.Name = "combStatus";
             this.combStatus.Size = new System.Drawing.Size(157, 28);
             this.combStatus.TabIndex = 8;
@@ -248,6 +249,19 @@
             this.dvgDados.Size = new System.Drawing.Size(516, 213);
             this.dvgDados.TabIndex = 16;
             // 
+            // button1
+            // 
+            this.button1.BackColor = System.Drawing.SystemColors.ActiveBorder;
+            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button1.ForeColor = System.Drawing.Color.White;
+            this.button1.Location = new System.Drawing.Point(842, 512);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(142, 45);
+            this.button1.TabIndex = 17;
+            this.button1.Text = "Voltar";
+            this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
+            // 
             // Form4
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -255,6 +269,7 @@
             this.BackgroundImage = global::THE_LAST_OF_US.Properties.Resources.supernatural1;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(1026, 578);
+            this.Controls.Add(this.button1);
             this.Controls.Add(this.dvgDados);
             this.Controls.Add(this.BtnExibir);
             this.Controls.Add(this.BtnConsul);
@@ -301,5 +316,6 @@
         private System.Windows.Forms.Button BtnEditar;
         private System.Windows.Forms.Button BtnNovo;
         private System.Windows.Forms.DataGridView dvgDados;
+        private System.Windows.Forms.Button button1;
     }
 }
