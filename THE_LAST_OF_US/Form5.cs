@@ -184,6 +184,7 @@ namespace THE_LAST_OF_US
             BtnExcluir.BackColor = ColorTranslator.FromHtml("#495861");
             BtnConsul.BackColor = ColorTranslator.FromHtml("#495861");
             button1.BackColor = ColorTranslator.FromHtml("#495861");
+            button2.BackColor = ColorTranslator.FromHtml("#495861");
             label2.BackColor = ColorTranslator.FromHtml("#495861");
             lblnome.BackColor = ColorTranslator.FromHtml("#495861");
             lbltipo.BackColor = ColorTranslator.FromHtml("#495861");
@@ -196,6 +197,17 @@ namespace THE_LAST_OF_US
             Form3 formAnterior = new Form3();
             formAnterior.Show();
             this.Hide();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            txtNome.Text = "";
+            txtdescri.Text = "";
+            txtID.Text = "";
+            combtipo.SelectedIndex = -1;
+            combtipo.SelectedValue = null;
+            combtipo.Text = "";
+           
         }
     }
 }

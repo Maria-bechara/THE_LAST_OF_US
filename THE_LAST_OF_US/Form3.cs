@@ -47,5 +47,10 @@ namespace THE_LAST_OF_US
         {
 
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
     }
 }

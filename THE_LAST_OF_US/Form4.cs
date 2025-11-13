@@ -26,6 +26,15 @@ namespace THE_LAST_OF_US
 
         private void Form4_Load(object sender, EventArgs e)
         {
+            dvgDados.BackgroundColor = ColorTranslator.FromHtml("#3b2f35");
+            dvgDados.DefaultCellStyle.BackColor = ColorTranslator.FromHtml("#3b2f35");
+            dvgDados.DefaultCellStyle.ForeColor = Color.White;
+            dvgDados.DefaultCellStyle.SelectionBackColor = ColorTranslator.FromHtml("#5a4048");
+            dvgDados.DefaultCellStyle.SelectionForeColor = Color.White;
+            dvgDados.ColumnHeadersDefaultCellStyle.BackColor = ColorTranslator.FromHtml("#2b1f24");
+            dvgDados.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+            dvgDados.EnableHeadersVisualStyles = false;
+            dvgDados.BorderStyle = BorderStyle.None;
             label6.BackColor = ColorTranslator.FromHtml("#3b2f35");
             BtnNovo.BackColor = ColorTranslator.FromHtml("#3b2f35");
             BtnEditar.BackColor = ColorTranslator.FromHtml("#3b2f35");
@@ -33,6 +42,7 @@ namespace THE_LAST_OF_US
             BtnExcluir.BackColor = ColorTranslator.FromHtml("#3b2f35");
             BtnConsul.BackColor = ColorTranslator.FromHtml("#3b2f35");
             button1.BackColor = ColorTranslator.FromHtml("#3b2f35");
+            button2.BackColor = ColorTranslator.FromHtml("#3b2f35");
             label2.BackColor = ColorTranslator.FromHtml("#3b2f35");
             label3.BackColor = ColorTranslator.FromHtml("#3b2f35");
             label4.BackColor = ColorTranslator.FromHtml("#3b2f35");
@@ -211,6 +221,20 @@ namespace THE_LAST_OF_US
             Form3 formAnterior = new Form3();
             formAnterior.Show();
             this.Hide();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            txtNome.Text = "";
+            txtIdade.Text = "";
+            txtID.Text = "";
+            combPapel.SelectedIndex = -1;
+            combPapel.SelectedValue = null;
+            combPapel.Text = "";
+            combStatus.SelectedIndex = -1;
+            combStatus.SelectedValue = null;
+            combStatus.Text = "";
+
         }
     }
 }
