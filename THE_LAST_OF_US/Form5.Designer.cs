@@ -28,14 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.combStatus = new System.Windows.Forms.ComboBox();
-            this.txtIdade = new System.Windows.Forms.TextBox();
+            this.combtipo = new System.Windows.Forms.ComboBox();
+            this.txtdescri = new System.Windows.Forms.TextBox();
             this.txtNome = new System.Windows.Forms.TextBox();
             this.txtID = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
+            this.lbldescri = new System.Windows.Forms.Label();
+            this.lbltipo = new System.Windows.Forms.Label();
+            this.lblnome = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.dvgDados = new System.Windows.Forms.DataGridView();
             this.BtnExibir = new System.Windows.Forms.Button();
@@ -47,28 +47,28 @@
             ((System.ComponentModel.ISupportInitialize)(this.dvgDados)).BeginInit();
             this.SuspendLayout();
             // 
-            // combStatus
+            // combtipo
             // 
-            this.combStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.combStatus.FormattingEnabled = true;
-            this.combStatus.Items.AddRange(new object[] {
+            this.combtipo.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.combtipo.FormattingEnabled = true;
+            this.combtipo.Items.AddRange(new object[] {
             "Cidade  ",
             "Zona Segura  ",
             "Laboratório  ",
             "Ruína"});
-            this.combStatus.Location = new System.Drawing.Point(284, 226);
-            this.combStatus.Name = "combStatus";
-            this.combStatus.Size = new System.Drawing.Size(157, 28);
-            this.combStatus.TabIndex = 19;
+            this.combtipo.Location = new System.Drawing.Point(284, 226);
+            this.combtipo.Name = "combtipo";
+            this.combtipo.Size = new System.Drawing.Size(157, 28);
+            this.combtipo.TabIndex = 19;
             // 
-            // txtIdade
+            // txtdescri
             // 
-            this.txtIdade.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtIdade.Location = new System.Drawing.Point(284, 272);
-            this.txtIdade.Multiline = true;
-            this.txtIdade.Name = "txtIdade";
-            this.txtIdade.Size = new System.Drawing.Size(157, 32);
-            this.txtIdade.TabIndex = 18;
+            this.txtdescri.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtdescri.Location = new System.Drawing.Point(284, 272);
+            this.txtdescri.Multiline = true;
+            this.txtdescri.Name = "txtdescri";
+            this.txtdescri.Size = new System.Drawing.Size(157, 32);
+            this.txtdescri.TabIndex = 18;
             // 
             // txtNome
             // 
@@ -99,41 +99,41 @@
             this.label6.Size = new System.Drawing.Size(0, 33);
             this.label6.TabIndex = 15;
             // 
-            // label5
+            // lbldescri
             // 
-            this.label5.AutoSize = true;
-            this.label5.BackColor = System.Drawing.Color.Black;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(120, 272);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(154, 33);
-            this.label5.TabIndex = 14;
-            this.label5.Text = "Descrição:";
+            this.lbldescri.AutoSize = true;
+            this.lbldescri.BackColor = System.Drawing.Color.Black;
+            this.lbldescri.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbldescri.ForeColor = System.Drawing.Color.White;
+            this.lbldescri.Location = new System.Drawing.Point(120, 272);
+            this.lbldescri.Name = "lbldescri";
+            this.lbldescri.Size = new System.Drawing.Size(154, 33);
+            this.lbldescri.TabIndex = 14;
+            this.lbldescri.Text = "Descrição:";
             // 
-            // label4
+            // lbltipo
             // 
-            this.label4.AutoSize = true;
-            this.label4.BackColor = System.Drawing.Color.Black;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(120, 226);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(80, 33);
-            this.label4.TabIndex = 13;
-            this.label4.Text = "Tipo:";
+            this.lbltipo.AutoSize = true;
+            this.lbltipo.BackColor = System.Drawing.Color.Black;
+            this.lbltipo.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbltipo.ForeColor = System.Drawing.Color.White;
+            this.lbltipo.Location = new System.Drawing.Point(120, 226);
+            this.lbltipo.Name = "lbltipo";
+            this.lbltipo.Size = new System.Drawing.Size(80, 33);
+            this.lbltipo.TabIndex = 13;
+            this.lbltipo.Text = "Tipo:";
             // 
-            // label3
+            // lblnome
             // 
-            this.label3.AutoSize = true;
-            this.label3.BackColor = System.Drawing.Color.Black;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(120, 174);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(101, 33);
-            this.label3.TabIndex = 12;
-            this.label3.Text = "Nome:";
+            this.lblnome.AutoSize = true;
+            this.lblnome.BackColor = System.Drawing.Color.Black;
+            this.lblnome.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblnome.ForeColor = System.Drawing.Color.White;
+            this.lblnome.Location = new System.Drawing.Point(120, 174);
+            this.lblnome.Name = "lblnome";
+            this.lblnome.Size = new System.Drawing.Size(101, 33);
+            this.lblnome.TabIndex = 12;
+            this.lblnome.Text = "Nome:";
             // 
             // label2
             // 
@@ -249,14 +249,14 @@
             this.Controls.Add(this.BtnEditar);
             this.Controls.Add(this.BtnNovo);
             this.Controls.Add(this.dvgDados);
-            this.Controls.Add(this.combStatus);
-            this.Controls.Add(this.txtIdade);
+            this.Controls.Add(this.combtipo);
+            this.Controls.Add(this.txtdescri);
             this.Controls.Add(this.txtNome);
             this.Controls.Add(this.txtID);
             this.Controls.Add(this.label6);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
+            this.Controls.Add(this.lbldescri);
+            this.Controls.Add(this.lbltipo);
+            this.Controls.Add(this.lblnome);
             this.Controls.Add(this.label2);
             this.Name = "Form5";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
@@ -269,14 +269,14 @@
         }
 
         #endregion
-        private System.Windows.Forms.ComboBox combStatus;
-        private System.Windows.Forms.TextBox txtIdade;
+        private System.Windows.Forms.ComboBox combtipo;
+        private System.Windows.Forms.TextBox txtdescri;
         private System.Windows.Forms.TextBox txtNome;
         private System.Windows.Forms.TextBox txtID;
         private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label lbldescri;
+        private System.Windows.Forms.Label lbltipo;
+        private System.Windows.Forms.Label lblnome;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.DataGridView dvgDados;
         private System.Windows.Forms.Button BtnExibir;
