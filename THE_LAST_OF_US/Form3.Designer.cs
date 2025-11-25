@@ -42,7 +42,7 @@
             this.pictureBox1.Image = global::THE_LAST_OF_US.Properties.Resources._1;
             this.pictureBox1.Location = new System.Drawing.Point(99, 157);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(187, 248);
+            this.pictureBox1.Size = new System.Drawing.Size(207, 263);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
@@ -51,9 +51,9 @@
             // pictureBox2
             // 
             this.pictureBox2.Image = global::THE_LAST_OF_US.Properties.Resources.Panfleto_Minimalista_Moderno_Cuide_da_Natureza_Verde_Cinza__1_;
-            this.pictureBox2.Location = new System.Drawing.Point(398, 157);
+            this.pictureBox2.Location = new System.Drawing.Point(425, 157);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(187, 248);
+            this.pictureBox2.Size = new System.Drawing.Size(207, 263);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox2.TabIndex = 1;
             this.pictureBox2.TabStop = false;
@@ -62,9 +62,9 @@
             // pictureBox3
             // 
             this.pictureBox3.Image = global::THE_LAST_OF_US.Properties.Resources._3;
-            this.pictureBox3.Location = new System.Drawing.Point(695, 157);
+            this.pictureBox3.Location = new System.Drawing.Point(758, 157);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(187, 248);
+            this.pictureBox3.Size = new System.Drawing.Size(207, 263);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox3.TabIndex = 2;
             this.pictureBox3.TabStop = false;
@@ -73,7 +73,7 @@
             // button1
             // 
             this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(799, 459);
+            this.button1.Location = new System.Drawing.Point(863, 497);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(139, 35);
             this.button1.TabIndex = 9;
@@ -87,14 +87,14 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::THE_LAST_OF_US.Properties.Resources.supernatural;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(950, 506);
+            this.ClientSize = new System.Drawing.Size(1023, 544);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.pictureBox1);
             this.Name = "Form3";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Form3";
+            this.Text = "THE LAST OF US";
             this.Load += new System.EventHandler(this.Form3_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();

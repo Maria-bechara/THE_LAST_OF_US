@@ -40,10 +40,10 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::THE_LAST_OF_US.Properties.Resources.SPLASH7;
+            this.pictureBox1.Image = global::THE_LAST_OF_US.Properties.Resources.TLOU;
             this.pictureBox1.Location = new System.Drawing.Point(0, 0);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(1057, 540);
+            this.pictureBox1.Size = new System.Drawing.Size(1102, 595);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
@@ -51,7 +51,7 @@
             // button1
             // 
             this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(461, 416);
+            this.button1.Location = new System.Drawing.Point(486, 458);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(139, 35);
             this.button1.TabIndex = 8;
@@ -61,7 +61,7 @@
             // 
             // progressBar1
             // 
-            this.progressBar1.Location = new System.Drawing.Point(110, 491);
+            this.progressBar1.Location = new System.Drawing.Point(128, 530);
             this.progressBar1.Name = "progressBar1";
             this.progressBar1.Size = new System.Drawing.Size(853, 30);
             this.progressBar1.TabIndex = 7;
@@ -70,7 +70,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(558, 454);
+            this.label2.Location = new System.Drawing.Point(583, 496);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(53, 31);
             this.label2.TabIndex = 6;
@@ -81,7 +81,7 @@
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(434, 454);
+            this.label1.Location = new System.Drawing.Point(459, 496);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(118, 31);
             this.label1.TabIndex = 5;
@@ -95,7 +95,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1057, 538);
+            this.ClientSize = new System.Drawing.Size(1101, 593);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.progressBar1);
             this.Controls.Add(this.label2);

@@ -202,5 +202,8 @@
   <ItemGroup>
     <None Include="Resources\supernatural %282%29.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TLOU.gif" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
