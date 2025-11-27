@@ -51,5 +51,10 @@ namespace THE_LAST_OF_US
 
             button1.Enabled = false;
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -103,6 +103,16 @@ namespace THE_LAST_OF_US.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap introo {
+            get {
+                object obj = ResourceManager.GetObject("introo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Panfleto_Minimalista_Moderno_Cuide_da_Natureza_Verde_Cinza {
             get {
                 object obj = ResourceManager.GetObject("Panfleto Minimalista Moderno Cuide da Natureza Verde Cinza", resourceCulture);

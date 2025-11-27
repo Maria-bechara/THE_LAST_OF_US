@@ -233,5 +233,15 @@ namespace THE_LAST_OF_US
             combestagio.Text = "";
           
         }
+
+        private void comblocal_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dvgDados_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

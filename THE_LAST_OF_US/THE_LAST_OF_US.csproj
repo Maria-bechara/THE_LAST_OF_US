@@ -205,5 +205,11 @@
   <ItemGroup>
     <None Include="Resources\TLOU.gif" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\introo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\thelast.sql" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

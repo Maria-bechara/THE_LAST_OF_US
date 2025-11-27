@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form6));
             this.label6 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
@@ -121,6 +122,7 @@
             this.comblocal.Name = "comblocal";
             this.comblocal.Size = new System.Drawing.Size(157, 32);
             this.comblocal.TabIndex = 15;
+            this.comblocal.SelectedIndexChanged += new System.EventHandler(this.comblocal_SelectedIndexChanged);
             // 
             // combestagio
             // 
@@ -170,6 +172,7 @@
             this.dvgDados.Name = "dvgDados";
             this.dvgDados.Size = new System.Drawing.Size(516, 213);
             this.dvgDados.TabIndex = 22;
+            this.dvgDados.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dvgDados_CellContentClick);
             // 
             // BtnExibir
             // 
@@ -287,6 +290,7 @@
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "Form6";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "INFECTADO";
